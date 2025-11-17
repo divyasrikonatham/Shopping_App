@@ -1,0 +1,171 @@
+﻿@model ShoppingApp.Models.LoginViewModel
+@{
+    Layout = null;
+}
+
+<style>
+    /* FULL PAGE RESET */
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        width: 100%;
+        overflow-x: hidden;
+        font-family: Arial, sans-serif;
+    }
+
+    /* BACKGROUND IMAGE WITH SOFT BLUR */
+    .background-image {
+        background-image: url('/images/s1.jpg');
+        filter: blur(8px);
+        height: 100%;
+        width: 100%;
+        position: fixed;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        z-index: -1;
+    }
+
+    /* LOGIN CONTAINER (MODERNIZED) */
+    .login-container {
+        position: relative;
+        background: rgba(255, 255, 255, 0.88);
+        border-radius: 14px;
+        box-shadow: 0 6px 25px rgba(0, 0, 0, 0.25);
+        width: 400px;
+        max-width: 90%;
+        margin: 80px auto;
+        padding: 40px 45px;
+        backdrop-filter: blur(5px);
+        animation: fadeIn 0.6s ease-in-out;
+    }
+
+    /* SMOOTH FADE ANIMATION */
+    @@keyframes fadeIn {
+        from
+
+    {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #333;
+        font-size: 28px;
+        font-weight: 700;
+    }
+
+    /* INPUT LABELS */
+    label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+        color: #444;
+        font-size: 15px;
+    }
+
+    /* INPUT FIELDS (SOFT, ROUNDED, MODERN) */
+    input[type="email"],
+    input[type="password"],
+    input[type="text"] {
+        width: 100%;
+        padding: 12px;
+        margin-top: 6px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: all 0.25s ease;
+        box-sizing: border-box;
+    }
+
+    input:focus {
+        border-color: #7b2ff7;
+        box-shadow: 0 0 6px rgba(123, 47, 247, 0.3);
+        outline: none;
+    }
+
+    /* ERROR MESSAGES */
+    span.field-validation-error {
+        color: red;
+        font-size: 13px;
+        margin-top: 3px;
+        display: block;
+    }
+
+    label input[type="checkbox"] {
+        margin-right: 8px;
+        vertical-align: middle;
+    }
+
+    /* LOGIN BUTTON — GRADIENT, LARGE, MODERN */
+    button {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 30px;
+        margin-top: 30px;
+        font-size: 18px;
+        font-weight: 600;
+        cursor: pointer;
+        color: white;
+        background: linear-gradient(45deg, #7b2ff7, #f107a3);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        transition: 0.3s ease;
+    }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+            background: linear-gradient(45deg, #ff72e1, #b13cff);
+        }
+
+    /* VALIDATION SUMMARY */
+    div.validation-summary-errors {
+        color: red;
+        margin-bottom: 15px;
+        font-weight: bold;
+        font-size: 14px;
+        background: rgba(255, 0, 0, 0.1);
+        padding: 10px;
+        border-left: 4px solid red;
+        border-radius: 6px;
+    }
+</style>
+
+<!-- BACKGROUND IMAGE -->
+<div class="background-image"></div>
+
+<!-- LOGIN BOX -->
+<div class="login-container">
+    <h2>Login</h2>
+
+    <form asp-action="Login" method="post" asp-antiforgery="true">
+        @Html.AntiForgeryToken()
+
+        <div asp-validation-summary="ModelOnly" class="validation-summary-errors"></div>
+
+        <label for="Email">Email</label>
+        <input asp-for="Email" id="Email" />
+        <span asp-validation-for="Email"></span>
+
+        <label for="Password">Password</label>
+        <input asp-for="Password" id="Password" type="password" />
+        <span asp-validation-for="Password"></span>
+
+        <label>
+            <input asp-for="RememberMe" /> Remember me
+        </label>
+
+        <button type="submit">Log In</button>
+    </form>
+</div>

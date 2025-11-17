@@ -1,0 +1,29 @@
+﻿@model ShoppingApp.Models.Order
+
+<h2>Order Confirmation</h2>
+<p>Thank you for your order!</p>
+
+<p>Order ID: @Model.Id</p>
+<p>Order Date: @Model.OrderDate.ToString("g")</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Unit Price</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.OrderItems)
+        {
+            <tr>
+                <td>@item.Product.Name</td>
+                <td>@item.Quantity</td>
+                <td>@item.UnitPrice.ToString("C")</td>
+                <td>@(item.Quantity* item.UnitPrice).ToString("C")</td>
+            </tr>
+        }
+    </tbody>
+</table>

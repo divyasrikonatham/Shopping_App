@@ -1,0 +1,586 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\ecommercedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\ecommercedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\identitydatainitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\identitydatainitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\migrations\\20251112102545_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\migrations\\20251112102545_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\migrations\\20251113045133_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\migrations\\20251113045133_secondmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\orders\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\orders\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\orders\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\orders\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\views\\orders\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\views\\orders\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251112102331_LatestMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ShoppingApp\\Migrations\\20251112102331_LatestMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\migrations\\20251116113619_addcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\migrations\\20251116113619_addcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\migrations\\20251116060102_addinitialseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\migrations\\20251116060102_addinitialseeding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|c:\\users\\divya\\source\\repos\\shoppingapp\\shoppingapp\\migrations\\20251113045459_addproductandcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D64609E-7A99-447E-8E99-A27125872444}|ShoppingApp\\ShoppingApp.csproj|solutionrelative:shoppingapp\\migrations\\20251113045459_addproductandcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T16:15:32.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAAOoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-16T11:41:54.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ShoppingApp\\Controllers\\CartController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:09:00.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\appsettings.json",
+              "RelativeDocumentMoniker": "ShoppingApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\appsettings.json",
+              "RelativeToolTip": "ShoppingApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T09:49:13.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ShoppingApp\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIAxwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:53:14.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "ShoppingApp\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-15T17:14:38.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAIwJ0AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T16:17:30.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Product\\Index.cshtml*",
+              "RelativeToolTip": "ShoppingApp\\Views\\Product\\Index.cshtml*",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAG4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T18:27:18.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwCwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T07:05:41.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Program.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Program.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Program.cs",
+              "RelativeToolTip": "ShoppingApp\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:49:33.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\CartItem.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:35:25.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20251116113619_Addcart.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251116113619_Addcart.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Migrations\\20251116113619_Addcart.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251116113619_Addcart.cs",
+              "RelativeToolTip": "ShoppingApp\\Migrations\\20251116113619_Addcart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T11:36:19.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IdentityDataInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\IdentityDataInitializer.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\IdentityDataInitializer.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\IdentityDataInitializer.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\IdentityDataInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T05:15:51.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T04:43:45.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EcommerceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\EcommerceDbContext.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\EcommerceDbContext.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\EcommerceDbContext.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\EcommerceDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBoAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:46:01.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\Cart.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:43:56.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20251116060102_AddInitialSeeding.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251116060102_AddInitialSeeding.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Migrations\\20251116060102_AddInitialSeeding.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251116060102_AddInitialSeeding.cs",
+              "RelativeToolTip": "ShoppingApp\\Migrations\\20251116060102_AddInitialSeeding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T06:01:02.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T06:15:19.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:56:50.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\Product.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:26:13.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ShoppingApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwCkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:03:21.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T17:15:25.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T05:53:51.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "ShoppingApp\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "ShoppingApp\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-13T05:49:10.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ShoppingApp\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ShoppingApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-13T05:48:59.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:07:24.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20251113045459_AddProductAndCategory.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251113045459_AddProductAndCategory.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Migrations\\20251113045459_AddProductAndCategory.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251113045459_AddProductAndCategory.cs",
+              "RelativeToolTip": "ShoppingApp\\Migrations\\20251113045459_AddProductAndCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:54:59.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251112102545_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251112102545_InitialMigration.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Migrations\\20251112102545_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251112102545_InitialMigration.cs",
+              "RelativeToolTip": "ShoppingApp\\Migrations\\20251112102545_InitialMigration.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:25:45.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251113045133_SecondMigration.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251113045133_SecondMigration.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Migrations\\20251113045133_SecondMigration.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251113045133_SecondMigration.cs",
+              "RelativeToolTip": "ShoppingApp\\Migrations\\20251113045133_SecondMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:51:33.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Orders\\History.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Orders\\History.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Orders\\History.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Orders\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T04:47:21.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Orders\\OrderConfirmation.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Orders\\OrderConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Orders\\OrderConfirmation.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Orders\\OrderConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T04:46:30.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Orders\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "ShoppingApp\\Views\\Orders\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Views\\Orders\\Checkout.cshtml",
+              "RelativeToolTip": "ShoppingApp\\Views\\Orders\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T04:45:46.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ShoppingApp\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAQwA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T04:11:01.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251112102331_LatestMigration.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251112102331_LatestMigration.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Migrations\\20251112102331_LatestMigration.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Migrations\\20251112102331_LatestMigration.cs",
+              "RelativeToolTip": "ShoppingApp\\Migrations\\20251112102331_LatestMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:23:31.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ShoppingApp\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\divya\\Source\\Repos\\ShoppingApp\\ShoppingApp\\Models\\OrderItem.cs",
+              "RelativeToolTip": "ShoppingApp\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T09:45:06.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
